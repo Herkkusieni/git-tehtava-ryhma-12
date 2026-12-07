@@ -1,6 +1,6 @@
 class Tehtava {
     public static void main(String[] args)
     {
-        //System.out.println("jea");
+        System.out.println("Lauri was here");
     }
 }
